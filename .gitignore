@@ -1,0 +1,10 @@
+*.obj
+*.mat
+*.dmr
+*.rsp
+*.mk
+*.bat
+*.tmw
+tmwinternal/
+networkParamsInfo_model.bin
+*.log
